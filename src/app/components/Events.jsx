@@ -1,30 +1,30 @@
 "use client";
 import { useState } from "react";
-import ScratchText from "../components/ScratchText";
-import MarriageCountdown from "../components/MarriageCountdown";
+// import ScratchText from "../components/ScratchText";
+// import MarriageCountdown from "../components/MarriageCountdown";
 export default function Events() {
-  const [revealed, setRevealed] = useState(false);
+  // const [revealed, setRevealed] = useState(false);
   return (
     <>
       <div className="mt-12 lg:mt-20 flex flex-col justify-center items-center">
         <p className="text-[#F6F0E4] font-cormorant-garamond md:text-2xl text-[17px] mb-6 md:mb-10">
-          It would be our privilege to have you with us on this joyous occasion
+          It would be our privilege to have you with us on this joyous occasion as follow
         </p>
-        <ScratchText onReveal={() => setRevealed(true)} />
+        {/* <ScratchText onReveal={() => setRevealed(true)} />
 
         {revealed && (
           <div className="countdown-fade-in">
             <MarriageCountdown />
           </div>
-        )}
+        )} */}
       </div>
       <div
         id="itinerary"
-        className="flex w-full min-w-0 scroll-mt-6 flex-col justify-center mt-20 lg:mt-40 items-center  md:relative md:left-1/2 lg:w-[calc(90vw-3rem)] 3xl:w-[calc(75vw-3rem)] md:max-w-none md:-translate-x-1/2"
+        className="flex w-full min-w-0 scroll-mt-6 flex-col justify-center mt-10 lg:mt-40 items-center  md:relative md:left-1/2 lg:w-[calc(90vw-3rem)] 3xl:w-[calc(75vw-3rem)] md:max-w-none md:-translate-x-1/2"
       >
-        <p className="md:text-4xl text-[24px] text-[#F6F0E4] parisienne-regular">
+        {/* <p className="md:text-4xl text-[24px] text-[#F6F0E4] parisienne-regular">
           On the following events
-        </p>
+        </p> */}
 
         <div className="grid w-full min-w-0 lg:grid-cols-3 md:grid-cols-2 grid-cols-1 lg:gap-12 gap-12 md:gap-8 pt-10 md:px-10">
           {/* Mata ki Chowki */}
@@ -36,7 +36,7 @@ export default function Events() {
             />
 
             <h2 className="text-[#775A19] jacques-francois-regular text-[26px] md:text-[25px] lg:text-[30px] mt-2">
-              Mata ki Chowki
+              Mata Ki Chowki
             </h2>
 
             <p className="text-[#775A19] jacques-francois-regular text-[18px] md:text-[17px] lg:text-xl mt-1">
@@ -62,7 +62,7 @@ export default function Events() {
             <div className="w-[200px] border-b border-[#E8D1AF] my-3" />
 
             <p className="text-[#775A19] jacques-francois-regular text-sm  md:text-[13px] lg:text-[15px] mt-2">
-              CHOWKI VENUE
+              CHOWKI
             </p>
 
             <p className="text-[#775A19] jacques-francois-regular text-xl md:text-[18px] lg:text-xl mt-1">
@@ -189,7 +189,7 @@ export default function Events() {
             />
 
             <h2 className="text-[#775A19] jacques-francois-regular text-[26px] md:text-[25px] lg:text-[30px] mt-2">
-              Jashn e Sagan
+              Jashn-e-Sagan
             </h2>
             <h2 className="text-[#775A19] jacques-francois-regular text-[14px] md:text-[16px] lg:text-[17px]">
               Sagan and Cocktail
@@ -240,7 +240,7 @@ export default function Events() {
 
           {/* Din Shagna Da */}
 
-          <div className="relative w-full min-h-175 md:min-h-190 lg:min-h-190 3xl:min-h-145  flex flex-col bg-[url('/assets/event_bg.webp')] rounded-2xl px-5  md:px-8 bg-no-repeat bg-center bg-[length:100%_100%] justify-center items-center text-center">
+          <div className="relative w-full min-h-145 md:min-h-190 lg:min-h-190 3xl:min-h-145  flex flex-col bg-[url('/assets/event_bg.webp')] rounded-2xl px-5  md:px-8 bg-no-repeat bg-center bg-[length:100%_100%] justify-center items-center text-center">
             <img
               src="/assets/din.png"
               alt="Mata Image"
@@ -267,7 +267,7 @@ export default function Events() {
               vows, honour traditions, and begin our forever.
             </p>
             <div className="w-full flex flex-col gap-2 px-11">
-              <div className="flex justify-between items-center bg-[#FFF0D9] border border-[#E8C99E] rounded-md px-3 py-1.5">
+              {/* <div className="flex justify-between items-center bg-[#FFF0D9] border border-[#E8C99E] rounded-md px-3 py-1.5">
                 <div className="flex flex-col items-start text-left">
                   <h3 className="font-cormorant-garamond text-[#805719] text-[14px] md:text-[15px] leading-tight">
                     Breakfast
@@ -276,15 +276,15 @@ export default function Events() {
                     The Haveli Verandah
                   </p>
                 </div>
-                <p className="jacques-francois-regular text-[#805719] text-[14px] ">
+                <p className=" jacques-francois-regular text-[#805719] text-[14px] ">
                   8:00 AM
                 </p>
-              </div>
+              </div> */}
 
               <div className="flex justify-between items-center bg-[#FFF0D9] border border-[#E8C99E] rounded-md px-3 py-1.5">
                 <div className="flex flex-col items-start text-left">
                   <h3 className="font-cormorant-garamond text-[#805719] text-[14px] md:text-[15px] leading-tight">
-                    Sehrahbandi and Baraat
+                    Sehra bandi and Baraat
                   </h3>
                   <p className="font-cormorant-garamond text-[#A17A3F] text-[12px] md:text-[13px] leading-tight">
                     Krishna Mandir
@@ -295,7 +295,7 @@ export default function Events() {
                 </p>
               </div>
 
-              <div className="flex justify-between items-center bg-[#FFF0D9] border border-[#E8C99E] rounded-md px-3 py-1.5">
+              {/* <div className="flex justify-between items-center bg-[#FFF0D9] border border-[#E8C99E] rounded-md px-3 py-1.5">
                 <div className="flex flex-col items-start text-left">
                   <h3 className="font-cormorant-garamond text-[#805719] text-[14px] md:text-[15px] leading-tight">
                     Wedding
@@ -307,7 +307,7 @@ export default function Events() {
                 <p className="jacques-francois-regular text-[#805719] text-[14px]">
                   12:00 PM
                 </p>
-              </div>
+              </div> */}
 
               <div className="flex justify-between items-center bg-[#FFF0D9] border border-[#E8C99E] rounded-md px-3 py-1.5">
                 <div className="flex flex-col items-start text-left">
@@ -347,7 +347,7 @@ export default function Events() {
           </div>
 
           {/* The Final Bet */}
-          <div className="relative w-full min-h-130 md:min-h-119 lg:min-h-129 flex flex-col bg-[url('/assets/event_bg.webp')] rounded-2xl px-5  md:px-8 bg-no-repeat bg-center bg-[length:100%_100%] justify-center items-center text-center">
+          <div className="relative w-full min-h-140 md:min-h-140 lg:min-h-129 flex flex-col bg-[url('/assets/event_bg.webp')] rounded-2xl px-5  md:px-8 bg-no-repeat bg-center bg-[length:100%_100%] justify-center items-center text-center">
             <img
               src="/assets/final.png"
               alt="Mata Image"
@@ -403,7 +403,7 @@ export default function Events() {
 
           {/* Vidaai */}
 
-          <div className=" relative w-full min-h-119 md:min-h-119 lg:min-h-129 flex flex-col bg-[url('/assets/event_bg.webp')] rounded-2xl px-5  md:px-8 bg-no-repeat bg-center bg-[length:100%_100%] justify-center items-center text-center">
+          <div className=" relative w-full min-h-130 md:min-h-119 lg:min-h-129 flex flex-col bg-[url('/assets/event_bg.webp')] rounded-2xl px-5  md:px-8 bg-no-repeat bg-center bg-[length:100%_100%] justify-center items-center text-center">
             <img
               src="/assets/vidaai.png"
               alt="Mata Image"
@@ -411,13 +411,14 @@ export default function Events() {
             />
 
             <h2 className="text-[#775A19] jacques-francois-regular text-[26px] md:text-[25px] lg:text-[30px] mt-2">
-              Vidaai
+              A New Beginning
             </h2>
-            {/* <p className="text-[#775A19] jacques-francois-regular text-[15px] md:text-[14px] lg:text-[15px] mt-1">
-            Breakfast
-          </p> */}
+             <h2 className="text-[#775A19] jacques-francois-regular text-[14px] md:text-[16px] lg:text-[17px] ">
+               Vidaai Ceremony
+            </h2>
+           
 
-            <p className="text-[#775A19] jacques-francois-regular text-[18px] md:text-[17px] lg:text-xl ">
+            <p className="text-[#775A19] jacques-francois-regular text-[18px] md:text-[17px] lg:text-xl mt-1">
               3rd Feb 2027
             </p>
 
@@ -457,6 +458,10 @@ export default function Events() {
               View Location
             </a>
           </div>
+
+
+
+          
         </div>
       </div>
     </>

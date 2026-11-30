@@ -116,7 +116,7 @@ export default function LadkiWeather() {
             as she begins her happily ever after!
           </p>
 
-          <p className="jacques-francois-regular text-sm md:text-base leading-relaxed mt-3">
+          <p className="jacques-francois-regular  text-2xl md:text-5xl leading-relaxed mt-3">
             -Dhanvi Gupta
           </p>
           {/* 
@@ -128,12 +128,10 @@ export default function LadkiWeather() {
 
           <div className="text-2xl mt-3">♥</div>
 
-          <p className="jacques-francois-regular text-sm md:text-2xl mt-3">
+          <p className="jacques-francois-regular text-[16px] md:text-2xl mt-3">
             With love,
           </p>
-          <h2 className="parisienne-regular  text-xl md:text-2xl mt-4 font-semibold">
-            ॐ साईं राम
-          </h2>
+        
           <h2 className="parisienne-regular  text-2xl md:text-5xl mt-2 font-semibold">
             Guptas, Aggarwals and Malhotras
           </h2>

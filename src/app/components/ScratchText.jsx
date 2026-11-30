@@ -365,7 +365,7 @@ export default function ScratchText({ onReveal }) {
           color: "#775A19",
           fontFamily: "EB Garamond, serif",
           fontWeight: 600,
-          fontSize: "clamp(28px, 4.5vw, 30px)",
+          fontSize: "clamp(24px, 4.5vw, 26px)",
           letterSpacing: ".5px",
           textShadow: "0 1px 6px rgba(255,215,0,.35)",
         }}

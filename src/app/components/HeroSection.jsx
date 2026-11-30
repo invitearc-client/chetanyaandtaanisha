@@ -5,7 +5,11 @@ import LadkeDetails from "../components/LadkeDetails";
 import LadkiDetails from "../components/LadkiDetails";
 import RoseHeroTemp from "../components/RoseHeroTemp";
 import BottomNavigation from "../components/BottomNavigation";
+import MarriageCountdown from "../components/MarriageCountdown";
+import ScratchText from "../components/ScratchText";
+
 export default function HeroSection({ onSideChange }) {
+  const [revealed, setRevealed] = useState(false);
   const [selectedSide, setSelectedSide] = useState(null);
 
   const selectSide = (side, event) => {
@@ -23,10 +27,10 @@ export default function HeroSection({ onSideChange }) {
       <div
         className=" absolute inset-0 z-0 w-full
     bg-[#faf4e8]
-    bg-[url('/assets/stock_mobile_bg3_n.png')]
+    bg-[url('/assets/stock_mobile_bg3n2.webp')]
     lg:bg-[url('/assets/stock_bg2.webp')]
     bg-top bg-no-repeat
-    bg-[length:150%_auto]
+    bg-[length:100%_auto]
     lg:bg-[length:100%_auto]"
       />
       <div className="pointer-events-none fixed inset-0 z-20 h-screen w-screen">
@@ -55,8 +59,17 @@ export default function HeroSection({ onSideChange }) {
           />
         </div>
 
+        <div className="mt-90 flex w-full max-w-[500px] flex-col items-center justify-center gap-4 md:mt-220 lg:mt-160 3xl:mt-220">
+          <ScratchText onReveal={() => setRevealed(true)} />
+
+          {revealed && (
+            <div className="countdown-fade-in">
+              <MarriageCountdown />
+            </div>
+          )}
+        </div>
         {/* ================= BUTTONS ================= */}
-        <div className="mt-85 flex w-full max-w-[500px]  items-center justify-center  md:gap-4 flex-row md:mt-160 lg:mt-180 3xl:mt-250">
+        <div className="mt-20 flex w-full max-w-[500px]  items-center justify-center  md:gap-4 flex-row ">
           {/* LADKE */}
           <button
             type="button"
