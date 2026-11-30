@@ -111,7 +111,7 @@ export default function LadkiEvents() {
             <div className="w-[200px] border-b border-[#E8D1AF] my-3" />
 
             <p className="text-[#775A19] jacques-francois-regular text-sm  md:text-[13px] lg:text-[15px] mt-2">
-              MEHENDI VENUE
+              MEHENDI
             </p>
 
             <p className="text-[#775A19] jacques-francois-regular text-xl md:text-[18px] lg:text-xl mt-1">

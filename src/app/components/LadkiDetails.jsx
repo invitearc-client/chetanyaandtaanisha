@@ -82,7 +82,7 @@ useEffect(() => {
           </h2>
 
           <p className="text-[#F6F0E4] font-cormorant-garamond md:text-2xl text-[16px]">
-            (Daughter of Mrs. Shweta and Mr. Amit Gupta )
+            (Daughter of Mrs. Shweta and Mr. Amit Gupta)
           </p>
 
           <h2 className="text-[#F6F0E4] beau-rivage-regular text-center text-[60px] md:text-7xl lg:text-[70px] leading-tight">
