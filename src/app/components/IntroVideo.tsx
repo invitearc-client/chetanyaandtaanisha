@@ -81,7 +81,7 @@ export default function IntroVideo({ onFinish }: { onFinish?: () => void }) {
             backgroundRepeat: "no-repeat",
           }}
         >
- <span className="absolute left-1/2 top-[40%] -translate-x-1/2 -translate-y-1/2 text-center text-3xl  text-[#C99333] md:text-4xl cormorant-garamond">
+ <span className="absolute left-1/2 top-[35%] -translate-x-1/2 -translate-y-1/2 text-center text-3xl  text-[#F8D7A0] md:text-4xl font-cormorant-garamond">
             Tap to Open
           </span>
         </button>
